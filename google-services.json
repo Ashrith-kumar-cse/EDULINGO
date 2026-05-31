@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "579471391984",
+    "project_id": "edulingo-9f120",
+    "storage_bucket": "edulingo-9f120.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:579471391984:android:b1c307e12bd781012cd635",
+        "android_client_info": {
+          "package_name": "com.example.languagetranslator"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVvXXgW-bvDVHJzqYehQmkcUymbrR2sGA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
